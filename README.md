@@ -1,6 +1,6 @@
 # ✨​Meu Sonho - Meu Futuro✨​
 Meu maior sonho é fazer medicina, com especialização em anestasia!
-Mas também quero ser um influênces conhecida e famosa
+Mas também quero ser uma influêncer conhecida e famosa
 
 ### 💉Medicina e especialização em anestesia
 
